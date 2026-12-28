@@ -2,6 +2,8 @@
 
 This repository hosts a script to seize Kaplan turbine runners. This script implements the sizing methodology as presented by Abeykoon & Hantsch [[1]](https://doi.org/10.11159/htff17.151), which is an adaption of the method presented in [[2]](https://doi.org/10.1007/978-3-8351-9035-1).
 
+The standalone [AxialFlowRunnerSizing.ipynb](AxialFlowRunnerSizing.ipynb) notebook applies a separate low-head axial-flow reference-runner scaling method from Alexander, Giddens, and Fuller. It includes reference-runner recalculation checks, a 2D blade outline, and an optional schematic 3D view.
+
 # Getting Started
 
 For getting started right away I recommend launch [![Binder](http://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/GeorgFerdinandSchneider/KaplanTurbineRunnerSizingTool/main?filepath=script.ipynb), which allows you to use and edit the script from your browser in a few seconds.
